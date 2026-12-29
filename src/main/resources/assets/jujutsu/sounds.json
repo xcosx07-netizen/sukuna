@@ -1,0 +1,20 @@
+{
+  "domain_sukuna_jp": {
+    "subtitle": "subtitles.jujutsu.domain_sukuna_jp",
+    "sounds": [
+      {
+        "name": "jujutsu:domain_sukuna_jp",
+        "stream": false
+      }
+    ]
+  },
+  "domain_gojo_jp": {
+    "subtitle": "subtitles.jujutsu.domain_gojo_jp",
+    "sounds": [
+      {
+        "name": "jujutsu:domain_gojo_jp",
+        "stream": false
+      }
+    ]
+  }
+}

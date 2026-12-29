@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "jujutsu",
+  "version": "${version}",
+  "name": "Sukuna & Gojo Fabric",
+  "description": "20 Sukuna fingers, R toggle, X domains, mark overlay, and Gojo outfit synergy.",
+  "authors": ["SRTKing11"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.srtking11.jujutsu.JujutsuMod"],
+    "client": ["com.srtking11.jujutsu.JujutsuClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}
